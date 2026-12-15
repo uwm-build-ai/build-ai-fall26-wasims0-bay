@@ -1,0 +1,20 @@
+- so_that: Workers find jobs faster
+  as_a: Bookkeeper
+  headline: Gig Search
+  i_want: Search and apply for local gigs
+  business_value: 8
+  effort: 3
+  effort_why: The story only requires displaying a list of listings and a single button to take an item, which is straightforward UI work. No backend integration, data persistence, or complex validation is needed. Thus it fits comfortably at the 3‑point effort level.
+  feature: feature_01
+- so_that: Better job matches increase earnings
+  as_a: Bookkeeper
+  headline: AI Matching
+  i_want: 🤖 AI recommends jobs based on skills and availability
+  business_value: 0
+  effort: 0
+- so_that: Users get help when choosing jobs
+  as_a: Bookkeeper
+  headline: Employer Reviews
+  i_want: 👤 View employer ratings and reviews
+  business_value: 0
+  effort: 0
